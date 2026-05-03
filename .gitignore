@@ -1,5 +1,2 @@
-database/health.db
-data/Global Health Statistics.csv
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
+*.db
+*.csv
